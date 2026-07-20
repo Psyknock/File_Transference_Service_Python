@@ -1,9 +1,9 @@
 # Plano de Testes – Projeto Socket File Transfer
 
-## 1. Objetivo
+# 1. Objetivo
 
 Este documento descreve o plano de testes do projeto de transferência de arquivos utilizando sockets TCP em Python. O objetivo é validar o funcionamento correto das funcionalidades implementadas no sistema cliente-servidor.
-===
+
 
 # 2. Ferramentas Utilizadas
 
@@ -24,19 +24,19 @@ Este documento descreve o plano de testes do projeto de transferência de arquiv
 
 # 3. Configurações do Ambiente
 
-## Sistema Operacional
+# Sistema Operacional
 
 * Windows 10/11
 * Compatível com Linux
 
-## Requisitos
+# Requisitos
 
 * Python 3 instalado
 * Git instalado
 * Conexão localhost habilitada
 * Porta TCP 5050 livre
 
-## Estrutura de Pastas
+# Estrutura de Pastas
 
 ```text
 projeto/
@@ -50,7 +50,6 @@ projeto/
     ├──test_sistema.py
     └──test_unitario.py
 ```
----
 
 # 4. Restrições
 
@@ -61,13 +60,11 @@ projeto/
 * Ambos os códigos precisam ser executados em terminais diferentes ou utilizando "&"
 * O servidor deve ser iniciado antes dos clientes
 
----
-
 # 5. Procedimentos de Teste
 
-## 5.1 Inicialização do Projeto
+# 5.1 Inicialização do Projeto
 
-### Iniciar servidor
+# Iniciar servidor
 
 ```bash
 py server.py
@@ -82,7 +79,7 @@ py client.py
 
 # 5.2 Procedimentos de Versionamento
 
-## Commit
+# Commit
 
 ```bash
 git add .
@@ -101,7 +98,7 @@ git push
 git pull
 ```
 
-## Pull Request
+# Pull Request
 
 1. Criar branch de desenvolvimento
 2. Realizar alterações
@@ -109,7 +106,6 @@ git pull
 4. Abrir Pull Request
 5. Revisar e aprovar alterações
 6. Realizar merge na branch principal
----
 
 # 5.3 Procedimento de Teste Estático
 
