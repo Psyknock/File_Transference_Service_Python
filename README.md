@@ -1,11 +1,11 @@
 #  Desenvolver um serviço de transferência de arquivos com as seguintes características:
 
-#  Criação de pasta no servidor a partir do cliente
-#  Alteração de pasta no cliente e no servidor
-#  Envio de arquivo
-#  Download de arquivo
-#  Listagem da pasta
-#  Remoção de arquivo no servidor
+- Criação de pasta no servidor a partir do cliente
+- Alteração de pasta no cliente e no servidor
+- Envio de arquivo
+- Download de arquivo
+- Listagem da pasta
+- Remoção de arquivo no servidor
 
 # Comandos para utilização
     py server.py
